@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FAISS index (regenerate from KB.txt instead of committing binary index files)
+faiss_index/
+
+# Chunked data (regenerate via chunk.py)
+chunks.json
+
+# OS/editor junk
+.DS_Store
+.vscode/
