@@ -1,7 +1,4 @@
-Listed directory antigravity
-Listed directory scratch
-
-# basic-rag-pipeline
+# Basic RAG Pipeline
 
 A modular, learning-focused **Retrieval-Augmented Generation (RAG)** pipeline built from scratch using Python.
 
